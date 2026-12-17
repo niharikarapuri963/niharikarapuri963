@@ -1,16 +1,18 @@
-## Hi there 👋
+v# About Me
 
-<!--
-**niharikarapuri963/niharikarapuri963** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Hi, I'm **Niharika Rapuri** 👋  
+I'm a B.Tech **Electronics & Communication Engineering (ECE)** student at **QIS College of Engineering and Technology** with a strong interest in hardware prototyping, embedded systems, and electric vehicle (EV) technology.
 
-Here are some ideas to get you started:
+## Featured Project
+* **Advanced Multi-Power Smart Vehicle (Hybrid EV & Petrol)**  
+  A dual-mode hardware prototype engineered to switch seamlessly between electric battery power and petrol to improve energy efficiency, lower emissions, and extend driving range.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills & Current Focus
+* **Hardware & Core:** Hybrid Powertrains, Embedded Systems, Analog & Digital Electronics, Signals & Systems
+* **Programming & Problem Solving:** Python, Embedded C *(byteXL Score: 1006)*
+* **Tools:** VS Code, Git & GitHub
+
+## Connect With Me
+* **LinkedIn:** [Add your LinkedIn URL here]
+* **GitHub:** [Add your GitHub URL here]
+* **Email:** [Add your Email here]
